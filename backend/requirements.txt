@@ -1,0 +1,40 @@
+# =============================================================================
+# SPOTDOWN - DEPENDÊNCIAS
+# =============================================================================
+
+# Framework Web
+fastapi>=0.110.0
+uvicorn>=0.29.0
+python-multipart>=0.0.9
+
+# Validação de Dados
+pydantic>=2.0.0
+pydantic[email]>=2.0.0
+
+# Configuração
+python-dotenv>=1.0.1
+
+# Banco de Dados - Core
+sqlalchemy>=2.0.27
+
+# Banco de Dados - Drivers
+pymysql>=1.1.0           # MySQL
+psycopg2-binary>=2.9.9   # PostgreSQL
+# SQLite já incluso no Python
+
+# Autenticação JWT
+python-jose[cryptography]>=3.3.0
+passlib[bcrypt]>=1.7.4
+bcrypt>=4.1.2
+
+# Spotify API
+spotipy>=2.23.0
+
+# Download
+yt-dlp>=2023.12.30
+
+# Metadados MP3
+mutagen>=1.47.0
+
+# HTTP
+requests>=2.31.0

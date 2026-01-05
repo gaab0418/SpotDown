@@ -1,0 +1,5 @@
+{
+  "name": "SpotDown",
+  "description": "Interface web profissional do SpotDown para download de músicas utilizando backend FastAPI.",
+  "requestFramePermissions": []
+}
